@@ -117,6 +117,7 @@ This repository is primarily for my personal learning journey, but suggestions a
 | [0073-set-matrix-zeroes](https://github.com/mailjayrathore/DSA-Questions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/mailjayrathore/DSA-Questions/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mailjayrathore/DSA-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/mailjayrathore/DSA-Questions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/mailjayrathore/DSA-Questions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/mailjayrathore/DSA-Questions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/mailjayrathore/DSA-Questions/tree/master/0485-max-consecutive-ones) |
@@ -134,11 +135,13 @@ This repository is primarily for my personal learning journey, but suggestions a
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/mailjayrathore/DSA-Questions/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/mailjayrathore/DSA-Questions/tree/master/0169-majority-element) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/mailjayrathore/DSA-Questions/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/mailjayrathore/DSA-Questions/tree/master/0073-set-matrix-zeroes) |
+| [0169-majority-element](https://github.com/mailjayrathore/DSA-Questions/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/mailjayrathore/DSA-Questions/tree/master/0205-isomorphic-strings) |
 | [0560-subarray-sum-equals-k](https://github.com/mailjayrathore/DSA-Questions/tree/master/0560-subarray-sum-equals-k) |
 ## Matrix
@@ -188,6 +191,7 @@ This repository is primarily for my personal learning journey, but suggestions a
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/mailjayrathore/DSA-Questions/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/mailjayrathore/DSA-Questions/tree/master/0169-majority-element) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/mailjayrathore/DSA-Questions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Linked List
 |  |
@@ -232,4 +236,12 @@ This repository is primarily for my personal learning journey, but suggestions a
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/mailjayrathore/DSA-Questions/tree/master/0075-sort-colors) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/mailjayrathore/DSA-Questions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/mailjayrathore/DSA-Questions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
