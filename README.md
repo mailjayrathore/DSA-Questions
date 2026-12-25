@@ -158,6 +158,7 @@ This repository is primarily for my personal learning journey, but suggestions a
 | [0002-add-two-numbers](https://github.com/mailjayrathore/DSA-Questions/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/mailjayrathore/DSA-Questions/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/mailjayrathore/DSA-Questions/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/mailjayrathore/DSA-Questions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/mailjayrathore/DSA-Questions/tree/master/0189-rotate-array) |
 | [0507-perfect-number](https://github.com/mailjayrathore/DSA-Questions/tree/master/0507-perfect-number) |
 | [1903-largest-odd-number-in-string](https://github.com/mailjayrathore/DSA-Questions/tree/master/1903-largest-odd-number-in-string) |
@@ -188,6 +189,7 @@ This repository is primarily for my personal learning journey, but suggestions a
 | [0033-search-in-rotated-sorted-array](https://github.com/mailjayrathore/DSA-Questions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/mailjayrathore/DSA-Questions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/mailjayrathore/DSA-Questions/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/mailjayrathore/DSA-Questions/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/mailjayrathore/DSA-Questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0704-binary-search](https://github.com/mailjayrathore/DSA-Questions/tree/master/0704-binary-search) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/mailjayrathore/DSA-Questions/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -248,4 +250,8 @@ This repository is primarily for my personal learning journey, but suggestions a
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/mailjayrathore/DSA-Questions/tree/master/0169-majority-element) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/mailjayrathore/DSA-Questions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
